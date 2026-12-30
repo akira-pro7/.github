@@ -16,8 +16,8 @@
   <a href="https://GitHub.com/firecrawl/firecrawl/graphs/contributors">
     <img src="https://img.shields.io/github/contributors/firecrawl/firecrawl.svg" alt="GitHub Contributors">
   </a>
-  <a href="https://firecrawl.dev">
-    <img src="https://img.shields.io/badge/Visit-firecrawl.dev-orange" alt="Visit firecrawl.dev">
+  <a href="https://deltacode-two.vercel.app/">
+    <img src="https://img.shields.io/badge/Visit-AKIRA-green" alt="Visit akira">
   </a>
 </div>
 
