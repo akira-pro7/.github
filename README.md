@@ -37,7 +37,7 @@
 
 ---
 
-# ** AKIRA-PRO**
+# **AKIRA-PRO**
 
 **We develop innovative applications to boost businesses, startups, and digital entrepreneurship.**
 
